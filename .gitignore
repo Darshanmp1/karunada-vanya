@@ -1,0 +1,27 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Gradle
+.gradle/
+build/
+
+# Firebase (Sensitive)
+# google-services.json
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Misc
+*.bak
+*.tmp
+*.hprof
+*.apk

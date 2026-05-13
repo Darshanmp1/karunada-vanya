@@ -1,0 +1,138 @@
+<resources>
+    <string name="nav_home">ಮನೆ</string>
+    <string name="nav_wiki">ವಿಕಿ</string>
+    <string name="nav_alerts">ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="nav_guide">ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="nav_sounds">ಶಬ್ದಗಳು</string>
+    <string name="nav_chat">ಚಾಟ್</string>
+
+    <string name="play_sound">ಶಬ್ದ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="ask_gemini">ಜೆಮಿನಿ AI ಕೇಳಿ</string>
+    <string name="post_alert_btn">ಎಚ್ಚರಿಕೆ ಪೋಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="submit">ಸಲ್ಲಿಸಿ</string>
+    <string name="cancel">ರದ್ದು ಮಾಡಿ</string>
+    <string name="retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="skip">ಬಿಟ್ಟುಬಿಡಿ</string>
+    <string name="search">ಹುಡುಕಿ</string>
+    <string name="send">ಕಳುಹಿಸಿ</string>
+
+    <string name="title_wiki">ವನ್ಯಜೀವಿ ವಿಕಿ</string>
+    <string name="title_alerts">ಚಲನೆ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="title_guide">ಸಹಬಾಳ್ವೆ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="title_sounds">ಅರಣ್ಯ ಶಬ್ದಗಳು</string>
+    <string name="title_post_alert">ದರ್ಶನ ವರದಿ ಮಾಡಿ</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್ಗಳು</string>
+    <string name="title_chat">ವನ್ಯಳೊಂದಿಗೆ ಮಾತಾಡಿ</string>
+
+    <string name="type_elephant">ಆನೆ</string>
+    <string name="type_leopard">ಚಿರತೆ</string>
+    <string name="type_tiger">ಹುಲಿ</string>
+    <string name="type_boar">ಕಾಡುಹಂದಿ</string>
+    <string name="type_snake">ಹಾವು</string>
+    <string name="type_bear">ಕರಡಿ</string>
+    <string name="type_other">ಇತರೆ</string>
+
+    <string name="label_animal_type">ಪ್ರಾಣಿಯ ಪ್ರಕಾರ</string>
+    <string name="label_village">ಗ್ರಾಮದ ಹೆಸರು</string>
+    <string name="label_desc">ವಿವರಣೆ (ಐಚ್ಛಿಕ)</string>
+    <string name="label_use_location">ನನ್ನ ಸ್ಥಳ ಬಳಸಿ</string>
+    <string name="msg_alert_success">ಎಚ್ಚರಿಕೆ ಯಶಸ್ವಿಯಾಗಿ ಪೋಸ್ಟ್ ಆಯಿತು</string>
+
+    <string name="error_no_internet">ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲ</string>
+    <string name="msg_offline_wiki">ಆಫ್ಲೈನ್ — ವಿಕಿ ಲಭ್ಯವಿದೆ</string>
+    <string name="msg_loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</string>
+    <string name="msg_no_alerts">ನಿಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ</string>
+    <string name="msg_rate_limit">ಗಂಟೆಗೆ ಗರಿಷ್ಠ 3 ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="msg_cached_ai">ಸಂಗ್ರಹಿಸಿದ AI ಉತ್ತರ</string>
+    <string name="msg_ai_busy">AI ಕಾರ್ಯನಿರತವಾಗಿದೆ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="msg_emergency">ತುರ್ತು: ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಕರೆ ಮಾಡಿ — 1926 (ಕರೆ ಮಾಡಲು ಇಲ್ಲಿ ಒತ್ತಿ)</string>
+    <string name="emergency_contact">ತುರ್ತು: ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಕರೆ ಮಾಡಿ — 1926 (ಕರೆ ಮಾಡಲು ಇಲ್ಲಿ ಒತ್ತಿ)</string>
+
+    <string name="status_endangered">ಅಳಿವಿನಂಚಿನಲ್ಲಿದೆ</string>
+    <string name="status_vulnerable">ದುರ್ಬಲ</string>
+    <string name="status_near_threatened">ಬೆದರಿಕೆಯ ಹತ್ತಿರ</string>
+    <string name="status_least_concern">ಕಡಿಮೆ ಕಾಳಜಿ</string>
+    <string name="status_critically_endangered">ಅತ್ಯಂತ ಅಳಿವಿನಂಚಿನಲ್ಲಿದೆ</string>
+
+    <string name="filter_all">ಎಲ್ಲಾ</string>
+    <string name="filter_mammal">ಸಸ್ತನಿಗಳು</string>
+    <string name="filter_bird">ಪಕ್ಷಿಗಳು</string>
+    <string name="filter_reptile">ಸರೀಸೃಪಗಳು</string>
+    <string name="filter_tree">ಮರಗಳು</string>
+
+    <string name="onboarding_1_title">ಕರ್ನಾಟಕದ ವನ್ಯಜೀವಿಯನ್ನು ರಕ್ಷಿಸಿ</string>
+    <string name="onboarding_1_desc">ಹುಲಿ, ಆನೆ ಮತ್ತು ಚಿರತೆ ನಮ್ಮ ಹೆಮ್ಮೆ. ಅವರನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ, ರಕ್ಷಿಸಿ.</string>
+    <string name="onboarding_2_title">ಅರಣ್ಯ ಮಿತ್ರರನ್ನು ತಿಳಿಯಿರಿ</string>
+    <string name="onboarding_2_desc">30 ಪ್ರಾಣಿಗಳ ಬಗ್ಗೆ ಆಫ್ಲೈನ್ನಲ್ಲಿ ಕಲಿಯಿರಿ.</string>
+    <string name="onboarding_3_title">ನಿಮ್ಮ ಸಮುದಾಯವನ್ನು ಎಚ್ಚರಿಸಿ</string>
+    <string name="onboarding_3_desc">ಪ್ರಾಣಿಗಳ ಚಲನೆ ತಕ್ಷಣ ತಿಳಿಸಿ. ಎಲ್ಲರನ್ನೂ ಸುರಕ್ಷಿತವಾಗಿ ಇರಿಸಿ.</string>
+
+    <string name="label_language">ಭಾಷೆ</string>
+    <string name="lang_en">ಇಂಗ್ಲಿಷ್</string>
+    <string name="lang_kn">ಕನ್ನಡ</string>
+    <string name="label_about">ಬಗ್ಗೆ</string>
+    <string name="label_version">ಆವೃತ್ತಿ</string>
+    <string name="label_developer">ಡೆವಲಪರ್</string>
+    <string name="app_description">ಕರ್ನಾಟಕದ ವನ್ಯಜೀವಿ ಶಿಕ್ಷಣ ಮತ್ತು ಸಮುದಾಯ ಎಚ್ಚರಿಕೆ ಅಪ್ಲಿಕೇಶನ್</string>
+    
+    <string name="chat_hint">ವನ್ಯಳನ್ನು ಕೇಳಿ...</string>
+    <string name="chat_empty">ಕರ್ನಾಟಕದ ವನ್ಯಜೀವಿಗಳ ಬಗ್ಗೆ ಏನಾದರೂ ಕೇಳಿ!</string>
+    <string name="chat_with_vanya">ವನ್ಯಳೊಂದಿಗೆ ಚಾಟ್ ಮಾಡಿ 🌿</string>
+    <string name="daily_insight_title">ದೈನಂದಿನ ವನ್ಯಜೀವಿ ಒಳನೋಟ</string>
+    <string name="language_settings">ಭಾಷಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="change_language">ಇಂಗ್ಲಿಷ್‌ಗೆ ಬದಲಾಯಿಸಿ</string>
+
+    <string name="offline_msg">ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ವಿಕಿ ಲಭ್ಯವಿದೆ.</string>
+    <string name="post_alert">ವನ್ಯಜೀವಿ ದರ್ಶನ ವರದಿ ಮಾಡಿ</string>
+    <string name="animal_type">ಪ್ರಾಣಿಯನ್ನು ಆರಿಸಿ</string>
+    <string name="location_taluk">ತಾಲ್ಲೂಕನ್ನು ಆರಿಸಿ</string>
+    <string name="location_village">ಗ್ರಾಮದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="description">ಹೆಚ್ಚಿನ ವಿವರಗಳು</string>
+    <string name="search_hint">ಪ್ರಾಣಿಗಳನ್ನು ಹುಡುಕಿ...</string>
+
+    <!-- Safety Guide Strings -->
+    <string name="guide_what_to_do">✅ ಏನು ಮಾಡಬೇಕು</string>
+    <string name="guide_what_not_to_do">❌ ಏನು ಮಾಡಬಾರದು</string>
+    <string name="guide_did_you_know">💡 ನಿಮಗೆ ಗೊತ್ತೇ?</string>
+    <string name="guide_report_sighting">ದರ್ಶನ ವರದಿ → ಸಮುದಾಯ ಎಚ್ಚರಿಕೆ</string>
+    <string name="guide_emergency_title">ತುರ್ತು ಸಂಪರ್ಕಗಳು</string>
+    <string name="guide_danger_dangerous">ಅಪಾಯಕಾರಿ</string>
+    <string name="guide_danger_caution">ಎಚ್ಚರ</string>
+    <string name="guide_danger_safe">ಸುರಕ್ಷಿತ</string>
+    <string name="guide_tap_to_call">ಕರೆ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="guide_toolbar_title">ಸಹಬಾಳ್ವೆ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="guide_toolbar_subtitle">Co-existence Guide</string>
+    <string name="contact_forest_dept">ಅರಣ್ಯ ಇಲಾಖೆ\n1926</string>
+    <string name="contact_ambulance">ಆಂಬುಲೆನ್ಸ್\n108</string>
+    <string name="contact_police">ಪೊಲೀಸ್\n100</string>
+    <string name="contact_wildlife_sos">ವನ್ಯಜೀವಿ SOS\n18002009821</string>
+
+    <!-- Home Screen -->
+    <string name="app_name_kn">ಕರುನಾಡ-ವನ್ಯ</string>
+    <string name="home_explore">ಅನ್ವೇಷಿಸಿ</string>
+    <string name="home_tile_wiki">ವನ್ಯಜೀವಿ ವಿಕಿ</string>
+    <string name="home_tile_wiki_sub">30+ ಪ್ರಭೇದ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="home_tile_alerts">ಚಲನೆ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="home_tile_alerts_sub">ನೈಜ-ಸಮಯ ಸಮುದಾಯ ಫೀಡ್</string>
+    <string name="home_tile_guide">ಸುರಕ್ಷತಾ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="home_tile_guide_sub">ವನ್ಯಜೀವಿ ಬಳಿ ಸುರಕ್ಷಿತವಾಗಿರಿ</string>
+    <string name="home_tile_sounds">ಅರಣ್ಯ ಶಬ್ದಗಳು</string>
+    <string name="home_tile_sounds_sub">ನಿಮ್ಮ ಕಾಡಿನಲ್ಲಿ ವನ್ಯಜೀವಿ ಕೇಳಿ</string>
+    <string name="home_wildlife_strip">ಕರ್ನಾಟಕದ ವನ್ಯಜೀವಿ</string>
+    <string name="home_conservation_banner">ಕರ್ನಾಟಕದಲ್ಲಿ 5 ಹುಲಿ ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು, 2 ಆನೆ ಕಾರಿಡಾರ್‌ಗಳು ಮತ್ತು 400 ಕ್ಕೂ ಹೆಚ್ಚು ವನ್ಯಜೀವಿ ಪ್ರಭೇದಗಳಿವೆ. ಅವುಗಳನ್ನು ರಕ್ಷಿಸಲು ಸಹಾಯ ಮಾಡಿ.</string>
+    <string name="fab_ask_vanya">ವನ್ಯ ಕೇಳಿ</string>
+
+    <!-- Settings - Taluk -->
+    <string name="settings_my_taluk">ನನ್ನ ತಾಲೂಕು</string>
+    <string name="settings_my_taluk_sub">ನಿಮ್ಮ ಪ್ರದೇಶದ ಎಚ್ಚರಿಕೆಗಳು ಮೊದಲು ತೋರಿಸಲ್ಪಡುತ್ತವೆ</string>
+    <string name="settings_taluk_not_set">ಹೊಂದಿಸಿಲ್ಲ</string>
+    <string name="settings_select_taluk">ತಾಲೂಕು / ಪ್ರದೇಶ ಆಯ್ಕೆ ಮಾಡಿ</string>
+
+    <!-- Alert Feed -->
+    <string name="alert_empty_title">ಸಕ್ರಿಯ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ 🌿</string>
+    <string name="alert_empty_subtitle">ಈಗ ಎಲ್ಲವೂ ಶಾಂತವಾಗಿದೆ</string>
+    <string name="alert_set_taluk_first">ದಯವಿಟ್ಟು ಮೊದಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನಿಮ್ಮ ತಾಲೂಕನ್ನು ಹೊಂದಿಸಿ</string>
+</resources>
+

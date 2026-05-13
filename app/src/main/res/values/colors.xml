@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_green">#1B5E20</color>
+    <color name="forest_green_light">#4CAF50</color>
+    <color name="earth_amber">#E65100</color>
+    <color name="warm_off_white">#FAFAF7</color>
+    <color name="dark_background">#1A1A1A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+    <color name="danger_red">#D32F2F</color>
+    <color name="caution_orange">#F57C00</color>
+    <color name="safe_blue">#1976D2</color>
+    <color name="danger_dark_red">#B71C1C</color>
+    <color name="safe_green">#558B2F</color>
+    <color name="amber_bg">#FFF8E1</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+</resources>
